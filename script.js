@@ -17,7 +17,7 @@
      dos editais enviadas pela Oriri.
      capa   → arquivo em imagens/ (vazio = arte da marca no lugar)
      fotos  → fotos extras da galeria do modal (imagens/)
-     videos → vídeos .mp4 do modal (videos/); o card ganha o selo "Contém vídeo"
+     videos → vídeos .mp4 do modal (na raiz, ao lado do index.html); o card ganha o selo "Contém vídeo"
      Ano / edital vazios = não informados (o campo some do modal).
      ========================================================= */
   var PROJETOS = [
@@ -134,8 +134,8 @@
     q('[data-m-ficha]').innerHTML = ficha.map(function (f) { return '<div><dt>' + f[0] + '</dt><dd>' + f[1] + '</dd></div>'; }).join('');
 
     var midia = (p.videos || []).map(function (v, i) {
-      return '<figure class="m-video"><button type="button" class="m-video-btn" data-vlb-src="videos/' + v + '" aria-label="' + esc('Assistir: ' + p.titulo + ', vídeo ' + (i + 1)) + '">' +
-        '<video muted playsinline preload="metadata" tabindex="-1" src="videos/' + v + '#t=0.1"></video>' +
+      return '<figure class="m-video"><button type="button" class="m-video-btn" data-vlb-src="' + v + '" aria-label="' + esc('Assistir: ' + p.titulo + ', vídeo ' + (i + 1)) + '">' +
+        '<video muted playsinline preload="metadata" tabindex="-1" src="' + v + '#t=0.1"></video>' +
         '<span class="m-play" aria-hidden="true"><svg><use href="#i-play"/></svg></span></button></figure>';
     }).concat((p.fotos || []).map(function (f, i) {
       return '<figure class="m-foto"><button type="button" class="car-btn" data-lightbox="imagens/' + f + '" data-legenda="' + esc(p.titulo) + '">' +
