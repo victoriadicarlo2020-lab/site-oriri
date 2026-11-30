@@ -187,7 +187,7 @@ p{margin:0}
 .preco .parcela{margin-top:14px;padding-top:12px;border-top:1px solid var(--luz-20);font-size:13.5px;line-height:1.55;color:var(--luz-70)}
 .preco .parcela b{color:var(--creme);font-weight:600}
 .preco .hero-mini{flex:1;min-height:30mm;margin:16px 0}
-.preco .hero-mini .tela{background-position:left 40%}
+.preco .hero-mini .tela{background:#EEE6D8 url("imagens/proposta/fundadora-ceo.jpg") center/contain no-repeat !important}
 .preco .ajustes{margin-top:auto;padding:16px 18px;background:rgba(246,242,235,.06);border-left:3px solid var(--dourado)}
 .preco .ajustes b{display:block;font:500 italic 16px/1.3 var(--serif);color:var(--creme)}
 .preco .ajustes p{margin-top:7px;font-size:12px;line-height:1.55;color:var(--luz-70)}
@@ -227,9 +227,20 @@ p{margin:0}
 .fechamento h3{color:var(--creme);font-size:22px}
 .fechamento h3 em{font-style:italic;color:var(--dourado)}
 .fechamento p{margin-top:4px;font-size:12px;color:var(--luz-70)}
-.fechamento .aviso{color:var(--dourado);font-weight:600}
-.botao.travado{background:rgba(246,242,235,.16);color:rgba(246,242,235,.55);cursor:not-allowed}
-.botao.travado:hover{background:rgba(246,242,235,.16)}
+.dom{font-weight:600;color:var(--vinho);white-space:nowrap}
+.lista b.dom{display:inline;font:600 12px/1.45 var(--sans);color:var(--vinho)}
+.cta-previa .dom{color:var(--dourado)}
+.incluido{display:flex;align-items:center;gap:14px;margin-top:18px;padding:12px 18px;background:var(--creme-2);border-left:3px solid var(--verde);font-size:13px;line-height:1.5;color:var(--tinta-70)}
+.incluido .ok{flex:none;width:26px;height:26px;border-radius:50%;background:var(--verde);color:var(--dourado);display:grid;place-items:center;font-weight:700}
+.incluido b{color:var(--verde)}
+.opcoes.unica{display:flex;justify-content:center;margin-top:16px}
+.opcoes.unica .opcao{width:205mm;display:grid;grid-template-columns:1fr 1.1fr;gap:0 28px;padding:24px 28px}
+.opcao .col-a{display:flex;flex-direction:column}
+.opcao .col-b{border-left:1px solid var(--linha);padding-left:28px;display:flex;flex-direction:column}
+.escolha{display:inline-flex;margin-top:10px;border:1px solid var(--luz-20);border-radius:999px;padding:3px;gap:3px}
+.escolha button{border:0;border-radius:999px;background:transparent;color:var(--luz-70);font:600 11px/1 var(--sans);padding:8px 13px;cursor:pointer;transition:background .25s,color .25s}
+.escolha button:hover{color:var(--creme)}
+.escolha button[aria-checked="true"]{background:var(--creme);color:var(--verde)}
 .passos{display:flex;gap:26px;margin:18px 0 0;font:600 10px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--verde)}
 .passos span{display:flex;align-items:center;gap:8px}
 .passos i{font:italic 400 16px/1 var(--serif);color:var(--dourado);letter-spacing:0}
@@ -253,8 +264,7 @@ p{margin:0}
   .slide{position:relative;inset:auto;width:297mm;height:210mm;opacity:1 !important;visibility:visible !important;transition:none;box-shadow:none;break-after:page;page-break-after:always;break-inside:avoid;page-break-inside:avoid}
   .slide:last-child{break-after:auto;page-break-after:auto}
   .url-print{display:block;margin-top:8px}
-  .botao.travado{background:var(--dourado);color:var(--verde)}
-  .fechamento .aviso,.opcao .escolher,.dica{display:none}
+  .fechamento .aviso,.opcao .escolher,.dica,.escolha{display:none}
   .opcao{transform:none !important;box-shadow:none !important}
 }
 </style>
@@ -303,7 +313,7 @@ p{margin:0}
             <div class="marco premio"><div class="n">2º</div><p class="t"><b>Lugar no Projeto Legado 2026 — Instituto Legado.</b><br>Reconhecimento nacional que coloca a Oriri entre as referências do setor.</p></div>
           </div>
           <div class="janela" role="img" aria-label="Prévia da página inicial do site da Oriri: Há 20 anos conectando propostas a oportunidades">
-            <div class="barra-j"><i></i><i></i><i></i><span>oriri.realliving.website</span></div>
+            <div class="barra-j"><i></i><i></i><i></i><span>oririagenciacultural.com.br</span></div>
             <div class="tela" style="background-image:url('imagens/proposta/home-hero.jpg')"></div>
           </div>
         </div>
@@ -362,8 +372,8 @@ p{margin:0}
       </div>
       <div class="cta-previa">
         <div>
-          <p><b>A prévia já está no ar.</b> Navegue pela experiência completa, no computador ou no celular.</p>
-          <span class="url-print">oriri.realliving.website</span>
+          <p><b>A prévia já está no ar.</b> Navegue pela experiência completa. A versão final será publicada no domínio próprio da agência: <b class="dom">oririagenciacultural.com.br</b></p>
+          <span class="url-print">Prévia ao vivo: oriri.realliving.website</span>
         </div>
         <a class="botao" href="https://oriri.realliving.website" target="_blank" rel="noopener">Acessar Prévia Ao Vivo <span class="seta">→</span></a>
       </div>
@@ -421,12 +431,12 @@ p{margin:0}
         <div class="preco">
           <div class="tag">Pagamento único</div>
           <h3>Implantação Completa da Plataforma</h3>
-          <div class="valor"><small>R$</small>4.000<small style="font-size:30px;vertical-align:baseline;margin:0;color:var(--creme)">,00</small></div>
+          <div class="valor"><small>R$</small>3.500<small style="font-size:30px;vertical-align:baseline;margin:0;color:var(--creme)">,00</small></div>
           <div class="avista">À vista</div>
           <p class="parcela">Ou <b>dividido no cartão em até 6x</b>, com os juros da maquininha.</p>
-          <div class="janela escura hero-mini" role="img" aria-label="Prévia da página inicial do site da Oriri">
-            <div class="barra-j"><i></i><i></i><i></i><span>oriri.realliving.website</span></div>
-            <div class="tela" style="background-image:url('imagens/proposta/home-hero.jpg')"></div>
+          <div class="janela escura hero-mini" role="img" aria-label="Prévia da seção Fundadora e CEO: Nathália Fernandes da Silva, 2º Lugar no Projeto Legado 2026 e o vídeo Por que a Oriri existe">
+            <div class="barra-j"><i></i><i></i><i></i><span>oririagenciacultural.com.br · fundadora</span></div>
+            <div class="tela" style="background-image:url('imagens/proposta/fundadora-ceo.jpg')"></div>
           </div>
           <div class="ajustes">
             <b>Personalização sob medida antes do lançamento</b>
@@ -436,7 +446,7 @@ p{margin:0}
         <div class="incluso">
           <div class="tag">O que está incluso</div>
           <ul class="lista">
-            <li><span class="i">i.</span><div><b>Site completo publicado</b><span>Entrega da plataforma no ar, pronta para ser divulgada.</span></div></li>
+            <li><span class="i">i.</span><div><b>Site completo publicado no domínio próprio</b><span>Plataforma no ar em <b class="dom">oririagenciacultural.com.br</b>, pronta para ser divulgada.</span></div></li>
             <li><span class="i">ii.</span><div><b>Acervo de fotos e vídeos</b><span>Integração de todo o material visual dos projetos.</span></div></li>
             <li><span class="i">iii.</span><div><b>Mural “Em Circulação”</b><span>Configuração da agenda viva na página inicial.</span></div></li>
             <li><span class="i">iv.</span><div><b>Captação de Newsletter</b><span>Implantação do cadastro de e-mails da base cultural.</span></div></li>
@@ -453,45 +463,44 @@ p{margin:0}
   <section class="slide continuidade" aria-label="Slide 6 de 6: Continuidade e próximos passos">
     <div class="pad">
       <div class="selo"><span class="num-romano">VI</span>&nbsp; Etapa 2 · Continuidade Após a Entrega</div>
-      <h2>Duas formas de manter a vitrine <em>sempre viva</em>.</h2>
-      <div class="opcoes" role="radiogroup" aria-label="Escolha o plano de continuidade">
-        <div class="opcao" role="radio" aria-checked="false" tabindex="0" data-plano="Opção A - Manutenção Anual de R$ 250/ano">
+      <h2>Um plano opcional para manter a vitrine <em>sempre viva</em>.</h2>
+      <div class="incluido"><span class="ok">✓</span><p><b>A publicação no domínio próprio da Oriri, <span class="dom">oririagenciacultural.com.br</span>, já faz parte da entrega inicial (Etapa 1).</b> Não há taxa anual de manutenção. A continuidade abaixo é opcional e cuida das novidades mês a mês.</p></div>
+      <div class="opcoes unica">
+        <div class="opcao destaque" role="checkbox" aria-checked="false" tabindex="0" id="card-plano">
           <div class="marcado">Plano Selecionado ✓</div>
-          <div class="tag">Opção A</div>
-          <h3>Manutenção Essencial Anual</h3>
-          <div class="valor"><strong>R$ 250,00</strong><span>/ ano · taxa única anual</span></div>
-          <p>Ideal para manter o site publicado, seguro e funcionando o ano inteiro dentro da estrutura da Cato Mídias, sem nenhuma preocupação técnica.</p>
-          <ul><li>Site publicado, seguro e estável o ano todo</li><li>Sem domínio próprio e sem atualizações mensais</li></ul>
-          <p class="nota">Isento caso a Oriri opte por domínio e hospedagem próprios.</p>
-          <div class="escolher">Clique para selecionar</div>
-        </div>
-        <div class="opcao destaque" role="radio" aria-checked="false" tabindex="0" data-plano="Opção B - Plano Mensal de R$ 450/mês">
-          <div class="marcado">Plano Selecionado ✓</div>
-          <div class="faixa">Recomendado</div>
-          <div class="tag">Opção B</div>
-          <h3>Continuidade &amp; Gestão de Novidades</h3>
-          <div class="valor"><strong>R$ 450,00</strong><span>/ mês</span></div>
-          <span class="bonus">1º mês gratuito como bônus</span>
-          <ul><li>Hospedagem e estabilidade</li><li>Atualização mensal do Mural “Em Circulação” e dos novos editais aprovados</li><li>Envio mensal da Newsletter Cultural para a base de inscritos</li><li>Suporte prioritário</li></ul>
-          <div class="escolher" style="margin-top:auto;padding-top:14px">Clique para selecionar</div>
+          <div class="faixa">Opcional · Recomendado</div>
+          <div class="col-a">
+            <div class="tag">Plano mensal</div>
+            <h3>Continuidade &amp; Gestão de Novidades</h3>
+            <div class="valor"><strong>R$ 450,00</strong><span>/ mês</span></div>
+            <span class="bonus">1º mês gratuito como bônus</span>
+            <p>Para a Oriri seguir em movimento depois do lançamento, sem ocupar a agenda da equipe: a gente mantém a vitrine atualizada e a base de contatos aquecida.</p>
+          </div>
+          <div class="col-b">
+            <ul><li>Atualização periódica do Mural “Em Circulação”</li><li>Inclusão dos novos editais aprovados</li><li>Envio mensal da Newsletter Cultural para a base de inscritos</li><li>Hospedagem, estabilidade e suporte prioritário</li></ul>
+            <div class="escolher" style="margin-top:auto;padding-top:14px">Clique para incluir o plano</div>
+          </div>
         </div>
       </div>
       <div class="passos" aria-label="Próximos passos">
         <span><i>1</i> Aprovação da proposta</span>
         <span><i>2</i> Rodada de ajustes</span>
         <span><i>3</i> Lançamento oficial</span>
-        <span><i>4</i> Continuidade</span>
+        <span><i>4</i> Continuidade (opcional)</span>
       </div>
       <div class="fechamento">
         <div class="t">
           <img src="imagens/oriri-simbolo.svg" alt="">
           <div>
             <h3>Vamos colocar a Oriri <em>em circulação</em>?</h3>
-            <p id="aviso-plano" class="aviso">Selecione uma opção acima para continuar.</p>
+            <div class="escolha" role="radiogroup" aria-label="O que a Oriri deseja aprovar">
+              <button type="button" role="radio" aria-checked="true" data-op="so">Somente a implantação · R$ 3.500</button>
+              <button type="button" role="radio" aria-checked="false" data-op="mais">Implantação + plano mensal</button>
+            </div>
             <span class="url-print" id="whats-print"></span>
           </div>
         </div>
-        <a class="botao travado" id="btn-whats" href="#" target="_blank" rel="noopener" aria-disabled="true">Falar com a Cato Mídias <span class="seta">→</span></a>
+        <a class="botao" id="btn-whats" href="#" target="_blank" rel="noopener">Falar com a Cato Mídias <span class="seta">→</span></a>
       </div>
     </div>
   </section>
@@ -511,36 +520,26 @@ p{margin:0}
   var WHATS_ORIRI = '5516997614775';
   function wa(num, msg) { return 'https://wa.me/' + num + '?text=' + encodeURIComponent(msg); }
   var btnWhats = document.getElementById('btn-whats');
-  var aviso = document.getElementById('aviso-plano');
   // Link padrão (usado também no PDF)
   btnWhats.href = wa(WHATS_CATO, 'Olá, Cato Mídias! Recebemos a proposta da plataforma da Oriri Agência Cultural e gostaríamos de conversar sobre os próximos passos.');
-  var plano = null;
-  var cards = document.querySelectorAll('.opcao[data-plano]');
-  function selecionar(card) {
-    cards.forEach(function (c) {
-      var on = c === card;
-      c.classList.toggle('selecionada', on);
-      c.setAttribute('aria-checked', on ? 'true' : 'false');
-      c.querySelector('.escolher').textContent = on ? 'Plano selecionado' : 'Clique para selecionar';
-    });
-    plano = card.getAttribute('data-plano');
-    btnWhats.classList.remove('travado');
-    btnWhats.removeAttribute('aria-disabled');
-    btnWhats.href = wa(WHATS_CATO, 'Olá, Cato Mídias! Gostaria de aprovar a proposta da Oriri Agência Cultural com a ' + plano + '.');
-    aviso.textContent = 'Ótima escolha! Agora é só falar com a gente.';
+  var MSG_SO = 'Olá, Cato Mídias! Gostaria de aprovar a proposta da Oriri Agência Cultural com a Implantação Completa da Plataforma (R$ 3.500,00).';
+  var MSG_MAIS = 'Olá, Cato Mídias! Gostaria de aprovar a proposta da Oriri Agência Cultural com a Implantação Completa da Plataforma (R$ 3.500,00) + o Plano de Continuidade & Gestão de Novidades (R$ 450/mês, com o 1º mês bônus).';
+  var cardPlano = document.getElementById('card-plano');
+  var botoesEscolha = document.querySelectorAll('.escolha button');
+  function definir(comPlano) {
+    cardPlano.classList.toggle('selecionada', comPlano);
+    cardPlano.setAttribute('aria-checked', comPlano ? 'true' : 'false');
+    cardPlano.querySelector('.escolher').textContent = comPlano ? 'Plano incluído · clique para remover' : 'Clique para incluir o plano';
+    botoesEscolha.forEach(function (bt) { bt.setAttribute('aria-checked', (bt.getAttribute('data-op') === 'mais') === comPlano ? 'true' : 'false'); });
+    btnWhats.href = wa(WHATS_CATO, comPlano ? MSG_MAIS : MSG_SO);
   }
-  cards.forEach(function (c) {
-    c.addEventListener('click', function () { selecionar(c); });
-    c.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); selecionar(c); }
-    });
+  definir(false);
+  cardPlano.addEventListener('click', function () { definir(!cardPlano.classList.contains('selecionada')); });
+  cardPlano.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); definir(!cardPlano.classList.contains('selecionada')); }
   });
-  btnWhats.addEventListener('click', function (e) {
-    if (!plano) {
-      e.preventDefault();
-      aviso.textContent = 'Selecione a Opção A ou a Opção B acima para continuar.';
-      document.querySelector('.opcoes').animate([{transform:'translateX(0)'},{transform:'translateX(-6px)'},{transform:'translateX(6px)'},{transform:'translateX(0)'}],{duration:320});
-    }
+  botoesEscolha.forEach(function (bt) {
+    bt.addEventListener('click', function () { definir(bt.getAttribute('data-op') === 'mais'); });
   });
 
   // Newsletter: demonstração da inscrição
