@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /proposta.html
+Disallow: /proposta
+Disallow: /proposta-oriri-cato-midias.pdf

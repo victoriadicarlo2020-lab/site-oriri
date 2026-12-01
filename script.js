@@ -13,7 +13,7 @@
   }
 
   /* =========================================================
-     PROJETOS: fonte = docs/BASE_ORIRI.md (seção 5) + artes oficiais
+     PROJETOS: fonte = base oficial de conteúdo da Oriri + artes oficiais
      dos editais enviadas pela Oriri.
      capa   → arquivo em imagens/ (vazio = arte da marca no lugar)
      fotos  → fotos extras da galeria do modal (imagens/)
@@ -25,28 +25,28 @@
       capa: 'ekaabo-01.jpg', fotos: ['ekaabo-02.jpg'],
       descricao: 'Um espetáculo do Grupo Corpo Negro: uma história sobre aquilo que perdemos, aquilo que permanece e os caminhos que nos levam de volta a nós mesmos.' },
     { id: 'sois', titulo: 'SÓIS', grupo: '', categoria: 'Espetáculo', edital: '', ano: '', cor: 'cafe',
-      capa: 'sois.png', fotos: ['espetaculo-01.png', 'espetaculo-02.jpg'],
+      capa: 'sois.webp', fotos: ['espetaculo-01.webp', 'espetaculo-02.jpg'],
       descricao: 'Um espetáculo para olhar, sentir e reconhecer.' },
     { id: 'o-mundo-comeca-na-cabeca', titulo: 'O Mundo Começa na Cabeça', grupo: 'Grupo Corpo Negro', categoria: 'Teatro', edital: 'Edital Território SESI-SP (2024) · Viagem Teatral SESI · ProAC', ano: '2024', cor: 'ocre',
-      capa: 'mundo-na-cabeca-02.png', fotos: ['mundo-na-cabeca-01.png', 'mundo-na-cabeca-02.png', 'espetaculos-01.png'], videos: ['o-mundo-comeca-na-cabeca.mp4', 'video-o-mundo-na-cabeca.mp4'],
+      capa: 'mundo-na-cabeca-02.webp', fotos: ['mundo-na-cabeca-01.webp', 'mundo-na-cabeca-02.webp', 'espetaculos-01.webp'], videos: ['o-mundo-comeca-na-cabeca.mp4', 'video-o-mundo-na-cabeca.mp4'],
       descricao: 'Um espetáculo teatral que incentiva crianças e adultos a pensarem sobre o racismo de forma lúdica.' },
     { id: 'funk-fockers-na-casa', titulo: 'Funk Fockers Na Casa', grupo: 'Funk Fockers', categoria: 'Dança', edital: 'ProAC PNAB Nº 25/2025 · Apoio à circulação e temporada de espetáculos de dança', ano: '', cor: 'verde',
-      capa: 'funk-fockers-foto-04.png', fotos: ['funk-fockers-foto-01.png', 'funk-fockers-foto-02.png', 'funk-fockers-foto-03.png', 'funk-fockers-foto-04.png', 'proac-aprovado-03.png'],
+      capa: 'funk-fockers-foto-04.webp', fotos: ['funk-fockers-foto-01.webp', 'funk-fockers-foto-02.webp', 'funk-fockers-foto-03.webp', 'funk-fockers-foto-04.webp', 'proac-aprovado-03.webp'],
       videos: ['funk-fockers-01.mp4', 'funk-fockers-02.mp4'] },
     { id: 'madame-m', titulo: 'Madame M', grupo: 'Cia. Teatro de Riscos', categoria: 'Teatro · Circo', edital: 'Edital Território SESI-SP (2024) · Viagem Teatral SESI · ProAC Editais', ano: '2024', cor: 'cafe',
-      capa: 'madame-m-05.png', fotos: ['madame-m-01.png', 'madame-m-02.png', 'madame-m-03.png', 'madame-m-04.png', 'madame-m-05.png', 'madame-m-06.png', 'madame-m-07.png'],
+      capa: 'madame-m-05.webp', fotos: ['madame-m-01.webp', 'madame-m-02.webp', 'madame-m-03.webp', 'madame-m-04.webp', 'madame-m-05.webp', 'madame-m-06.webp', 'madame-m-07.webp'],
       descricao: 'Criação cênica original, híbrida e musical destinada às infâncias. Madame M vive pelas ruas de uma cidade qualquer e carrega, em seu carrinho, objetos carregados de memória, afeto e imaginação. Com classificação livre e linguagem não verbal, amplia o acesso para pessoas surdas e com deficiência auditiva.' },
     { id: 'boccaccione', titulo: 'Cia. Teatral Boccaccione · Repertório & Circulação', grupo: 'Cia. Teatral Boccaccione', categoria: 'Teatro', edital: 'ProAC · Circuito TUSP', ano: '', cor: 'terra',
-      capa: 'boccaccione-07.png', fotos: ['boccaccione-01.png', 'boccaccione-02.png', 'boccaccione-03.png', 'boccaccione-04.png', 'boccaccione-05.png', 'boccaccione-06.png', 'boccaccione-07.png'] },
+      capa: 'boccaccione-07.webp', fotos: ['boccaccione-01.webp', 'boccaccione-02.webp', 'boccaccione-03.webp', 'boccaccione-04.webp', 'boccaccione-05.webp', 'boccaccione-06.webp', 'boccaccione-07.webp'] },
     { id: 'semana-patrimonio', titulo: 'Semana de Valorização do Patrimônio Cultural', grupo: '', sub: 'Curadoria & Produção Executiva', categoria: 'Patrimônio', edital: '', ano: '', cor: 'ocre',
-      capa: 'semana-da-valorizacao-do-patrimonio-01.png',
-      fotos: ['semana-da-valorizacao-do-patrimonio-01.png', 'semana-da-valorizacao-do-patrimonio-02.png', 'semana-da-valorizacao-do-patrimonio-03.png', 'semana-da-valorizacao-do-patrimonio-04.png', 'semana-da-valorizacao-do-patrimonio-05.png', 'semana-da-valorizacao-do-patrimonio-06.png'] },
+      capa: 'semana-da-valorizacao-do-patrimonio-01.webp',
+      fotos: ['semana-da-valorizacao-do-patrimonio-01.webp', 'semana-da-valorizacao-do-patrimonio-02.webp', 'semana-da-valorizacao-do-patrimonio-03.webp', 'semana-da-valorizacao-do-patrimonio-04.webp', 'semana-da-valorizacao-do-patrimonio-05.webp', 'semana-da-valorizacao-do-patrimonio-06.webp'] },
     { id: 'afrocirco-saberes', titulo: 'AfroCirco: Saberes em Encruzilhada', grupo: '', categoria: 'Circo', edital: 'ProAC PNAB Nº 31/2025 · Apoio a espetáculos ou números de circo', ano: '', cor: 'terra',
-      capa: 'espetaculo-02.jpg', fotos: ['proac-aprovado-05.png'], videos: ['video-oriri-circo.mp4'] },
+      capa: 'espetaculo-02.jpg', fotos: ['proac-aprovado-05.webp'], videos: ['video-oriri-circo.mp4'] },
     { id: 'auto-retrato', titulo: 'Auto Retrato, Alvo Retrato: Processos Presentes em Circulação', grupo: '', categoria: 'Artes visuais', edital: 'ProAC PNAB Nº 26/2025 · Apoio à circulação de exposição de artes visuais', ano: '', cor: 'areia',
-      capa: 'oficinas-01.webp', capaPos: 'right center', fotos: ['proac-aprovado-04.png'] },
+      capa: 'oficinas-01.webp', capaPos: 'right center', fotos: ['proac-aprovado-04.webp'] },
     { id: 'acervo-cedep', titulo: 'Digitalização do Acervo CEDEP – Cerâmica São Luiz', grupo: 'ONG Vivacidade', categoria: 'Memória e patrimônio', edital: 'ProAC LAB · Lei Aldir Blanc', ano: '', cor: 'areia',
-      capa: 'projetos.png', descricao: 'A Cerâmica é ponto de cultura.' },
+      capa: 'projetos.webp', descricao: 'A Cerâmica é ponto de cultura.' },
     { id: 'afrocirco', titulo: 'AfroCirco: Rir, Resistir e Recriar', grupo: '', categoria: 'Circo', edital: 'Rumos Itaú Cultural', ano: '2023–2024', cor: 'ocre' },
     { id: 'fernanda-marx', titulo: 'Fernanda Marx canta Alcione & Flor de Café 10 anos', grupo: 'Fernanda Marx', categoria: 'Música', edital: 'Edital Território SESI-SP · ProAC', ano: '', cor: 'areia' },
     { id: 'um-tanto-de-sonho', titulo: 'Um Tanto de Sonho', grupo: 'Coletivo CabarElas', categoria: 'Circo', edital: 'Programação Mundo Circo SP', ano: '2024', cor: 'verde' },
